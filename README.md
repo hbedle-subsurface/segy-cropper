@@ -8,6 +8,8 @@ nothing is uploaded.
 **Use it:** open the GitHub Pages address of this repository, or download
 `index.html` and open it from your computer (it works offline).
 
+https://hbedle-subsurface.github.io/segy-cropper/
+
 * All files should share one grid; the crop is applied to each file.
 * Inline / crossline header bytes are set at the top (defaults 189 / 193).
 * Headers are copied from each input; the sample count and start time are
